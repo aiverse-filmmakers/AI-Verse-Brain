@@ -3,7 +3,7 @@ architecture: intent-cognition-initiative-learning
 package:
   name: AI-Verse Brain
   python: ">=3.9"
-version: "0.1.0-beta.3.dev0"
+version: "0.1.0-beta.4"
 status: development
 
 purpose: "Universal intelligence layer for persistent intent, initiative, bounded execution, verification, learning, and controlled self-improvement."

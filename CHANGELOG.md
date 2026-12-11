@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0-beta.3.dev0
+## 0.1.0-beta.4
 
 Development identity for post-beta work. This moving development line is distinct from the accepted immutable `0.1.0-beta.2` artifact.
 
