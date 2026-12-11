@@ -4,7 +4,7 @@
 
 AI-Verse Brain gives capable agents a durable direction-and-control layer without turning the model into the source of authority. It can run standalone and can integrate with AI-Verse OS and AI-Verse Memory while remaining a separate repository and responsibility boundary.
 
-> Status: **post-beta development `0.1.0-beta.3.dev0`**. The accepted beta.2 artifact remains pinned to its immutable revision.
+> Status: **beta `0.1.0-beta.4`**.
 
 ## What Brain owns
 

@@ -27,7 +27,7 @@ class BrainYamlParses(unittest.TestCase):
     def test_manifest_is_valid_yaml_with_expected_shape(self):
         data = yaml.safe_load((ROOT / "BRAIN.yaml").read_text(encoding="utf-8"))
         self.assertIsInstance(data, dict)
-        self.assertEqual(data["version"], "0.1.0-beta.3.dev0")
+        self.assertEqual(data["version"], "0.1.0-beta.4")
         self.assertEqual(data["status"], "development")
         self.assertEqual(data["state_schema_version"], "1.0")
         self.assertEqual(data["package"], {"name": "AI-Verse Brain", "python": ">=3.9"})
